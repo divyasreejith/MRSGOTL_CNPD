@@ -1,0 +1,4 @@
+Sampling Frequency (Hz): 250.0
+Number of Channels: 24
+Channel Names: ['FP1', 'FP2', 'F3', 'F4', 'C3', 'C4', 'P3', 'P4', 'O1', 'O2', 'F7', 'F8', 'T7', 'T8', 'P7', 'P8', 'Fz', 'Cz', 'Pz', 'M1', 'M2', 'AFz', 'CPz', 'POz']
+Duration (seconds): 599.804
