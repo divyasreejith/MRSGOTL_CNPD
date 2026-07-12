@@ -1,1 +1,1 @@
-# MRSGOTL_Chronic_Neuropathic_Pain_Detection
+DOI: 10.5281/zenodo.21317126
